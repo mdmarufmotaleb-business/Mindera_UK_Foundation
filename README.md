@@ -1,1 +1,1 @@
-# Mindera_UK_Foundation
+Projects completed at Mindera UK Foundation (November 16th 2026 - November 27th 2026)

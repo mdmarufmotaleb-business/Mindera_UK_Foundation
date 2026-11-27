@@ -1,0 +1,67 @@
+<!-- Declares that this document uses HTML5. -->
+<!DOCTYPE html>
+
+<!-- Starts the HTML document and specifies that its language is English. -->
+<html lang="en">
+
+<!-- Contains information about the webpage that is not directly displayed in the page body. -->
+<head>
+
+  <!-- Sets the character encoding to UTF-8 so the page supports a wide range of characters. -->
+  <meta charset="UTF-8">
+
+  <!-- Makes the website responsive by adjusting its width to the device's screen size. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Sets the title displayed in the browser tab. -->
+  <title> Walk It </title>
+
+  <!-- Connects the external CSS file, which controls the appearance and styling of the website. -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Connects the external JavaScript file and uses defer to make it execute after the HTML has been parsed. -->
+  <script src="script.js" defer></script>
+
+<!-- Closes the head section. -->
+</head>
+
+<!-- Starts the body, which contains the content visible on the webpage. -->
+<body>
+
+  <video class="weather-background" autoplay muted loop playsinline aria-hidden="true">
+  </video>
+
+  <!-- Creates the main content area and assigns it the CSS class "card" for styling. -->
+  <main class="card">
+
+    <!-- Displays the main heading of the website. -->
+    <h1> Walk It </h1>
+
+    <!-- Provides a short description explaining what the website does. -->
+    <p>Check whether the current weather looks suitable for a dog walk.</p>
+
+    <!-- Creates a form that allows users to submit a location for a weather search. -->
+    <form id="weather-form">
+
+      <!-- Creates a label describing the location input field. -->
+      <label for="location-input">Enter a UK town, city or postcode</label>
+
+      <!-- Groups the location input and search button together using a CSS class. -->
+      <div class="search-row">
+        <input id="location-input" name="location" type="text" placeholder="e.g. Leicester" required>
+
+        <!-- Creates a submit button that starts the weather search when clicked. -->
+        <button id="search-button" type="submit">Check weather</button>
+
+      </div>
+
+    </form>
+   <p id="status" role="status" aria-live="polite"></p>
+
+   <section id="weather-result" aria-live="polite"></section>
+   <section id="alternatives"></section>
+  </main>
+
+</body>
+
+</html>
